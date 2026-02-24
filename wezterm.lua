@@ -10,7 +10,10 @@ config.audible_bell = "Disabled"
 config.window_background_image = wezterm.home_dir .. "/.config/wezterm/wallpaper.jpg"
 config.window_background_opacity = 1
 config.window_background_image_hsb = {
-	brightness = 0.002,
+	brightness = 0.020,
 }
+
+config.scrollback_lines = 10000
+config.font = wezterm.font("Hack Nerd Font")
 
 return config
